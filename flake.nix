@@ -2,7 +2,7 @@
   description = "NixOS board support for the Radxa ROCK 4B+";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     rockchip.url = "github:nabam/nixos-rockchip/2f0b1593335e5e3d661390d0246a0abbe3f651bb";
 
@@ -26,7 +26,6 @@
         "aarch64-linux"
         "x86_64-linux"
         "aarch64-darwin"
-        "x86_64-darwin"
       ];
       forAllSystems = lib.genAttrs systems;
       pkgsFor = system: nixpkgs.legacyPackages.${system};
@@ -36,7 +35,7 @@
         firmwareOffset = 32768;
         rootStart = "16M";
         uboot = rockchip.packages.${boardSystem}.uBootRadxaRock4;
-        kernelPackages = rockchip.legacyPackages.${boardSystem}.kernel_linux_latest_rockchip_stable;
+        kernelPackages = rockchip.legacyPackages.${boardSystem}.kernel_linux_latest_rockchip_unstable;
       };
 
       substituters = {
