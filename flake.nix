@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
 
-    rockchip.url = "github:nabam/nixos-rockchip/v26.05.20260627.714a5f8";
+    rockchip.url = "github:nabam/nixos-rockchip/2f0b1593335e5e3d661390d0246a0abbe3f651bb";
 
     disko.url = "github:nix-community/disko/latest";
     disko.inputs.nixpkgs.follows = "nixpkgs";

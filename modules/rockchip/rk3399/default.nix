@@ -15,7 +15,7 @@ in
     kernelPackages = lib.mkOption {
       type = lib.types.raw;
       default = board.kernelPackages;
-      description = "Kernel and modules. The default is the Rockchip build these boards were tested with, not the consumer's nixpkgs kernel.";
+      description = "Kernel and modules.";
     };
   };
 
